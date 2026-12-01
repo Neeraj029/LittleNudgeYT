@@ -1,6 +1,6 @@
-# pp_edtech
+# LittleNudge yt client
 
-It's full form is "Procrastinator-Proof education technology" 😛
+"Procrastinator-Proof education technology" 😛
 Imagine you started studying and after few mins, you ended up procrastinating by watching other videos 😢
 we all have been there. This is an attempt to solve this issue
 
